@@ -20,5 +20,8 @@ Weather: Provides real-time weather updates and forecasts, helping travelers pla
   
  Finally, run the app using:ionic serve
  
+# Fun Fact
+
+Roscommon is home to 'Sean's Bar' in Athlone, Ireland's oldest pub, dating back to 900 AD.
 
 
